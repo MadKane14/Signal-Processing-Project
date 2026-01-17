@@ -1,0 +1,58 @@
+         DRUM BEAT ANALYSIS RESULTS
+Audio File: File2.wav
+Sample Rate: 44100 Hz | Duration: 12.96 sec
+DETECTING DRUM HITS...
+  Hits detected: 23 (1.77 hits/sec)
+
+MEASURING DURATIONS...
+  Avg: 84.0 ms | Min: 0.0 ms | Max: 1024.4 ms
+
+CLUSTERING INSTRUMENTS...
+  Instrument 1: 9 hits (39.1%)
+  Instrument 2: 1 hits (4.3%)
+  Instrument 3: 13 hits (56.5%)
+         ALL DETECTED HITS
+Hit#  Time(s)  Duration(ms)  Instrument  Strength
+  1    0.710       4.74          3        0.115
+  2    1.040       6.55          1        0.154
+  3    2.290       0.50          1        0.123
+  4    3.270     300.00          3        0.241
+  5    3.570       2.72          1        0.248
+  6    4.390       1.20          1        0.230
+  7    5.480       2.24          3        0.121
+  8    5.830     328.28          3        0.297
+  9    6.160       4.38          3        0.199
+ 10    6.990       2.29          1        0.143
+ 11    7.470     140.54          3        0.166
+ 12    8.090      13.67          3        0.169
+ 13    8.460       2.02          1        0.256
+ 14    8.750       0.09          1        0.213
+ 15    9.270       3.72          3        0.172
+ 16    9.740       0.66          3        0.260
+ 17    9.910       1.52          3        0.443
+ 18   10.000       1.02          1        0.177
+ 19   10.330       0.25          1        0.506
+ 20   10.550       0.05          3        0.503
+ 21   10.780       1.36          3        0.349
+ 22   10.970      90.00          3        0.799
+ 23   11.060    1024.42          2        0.491
+Total hits: 23
+         INSTRUMENT STATISTICS
+
+Instrument 1: 9 hits
+  Duration: 1.8 ms (avg) | 0.1 - 6.6 ms (range)
+  Time range: 1.040 - 10.330 sec
+  Hit times: 1.040 2.290 3.570 4.390 6.990 8.460 8.750 10.000 10.330 
+
+Instrument 2: 1 hits
+  Duration: 1024.4 ms (avg) | 1024.4 - 1024.4 ms (range)
+  Time range: 11.060 - 11.060 sec
+  Hit times: 11.060 
+
+Instrument 3: 13 hits
+  Duration: 68.6 ms (avg) | 0.0 - 328.3 ms (range)
+  Time range: 0.710 - 10.970 sec
+  Hit times: 0.710 3.270 5.480 5.830 6.160 7.470 8.090 9.270 9.740 9.910 ... (3 more)
+
+Visualizations generated successfully!
+         ANALYSIS COMPLETE

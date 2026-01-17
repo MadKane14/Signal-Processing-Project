@@ -1,0 +1,47 @@
+         DRUM BEAT ANALYSIS RESULTS
+Audio File: File1.wav
+Sample Rate: 44100 Hz | Duration: 12.56 sec
+DETECTING DRUM HITS...
+  Hits detected: 15 (1.19 hits/sec)
+
+MEASURING DURATIONS...
+  Avg: 302.4 ms | Min: 0.1 ms | Max: 1048.1 ms
+
+CLUSTERING INSTRUMENTS...
+  Instrument 1: 1 hits (6.7%)
+  Instrument 2: 8 hits (53.3%)
+  Instrument 3: 6 hits (40.0%)
+         ALL DETECTED HITS
+Hit#  Time(s)  Duration(ms)  Instrument  Strength
+  1    0.590       2.18          3        0.241
+  2    1.640     290.00          2        0.467
+  3    1.930     704.08          2        0.112
+  4    2.640       2.00          3        0.291
+  5    3.630     309.86          2        0.697
+  6    3.960     189.73          2        0.744
+  7    4.150     527.32          2        0.248
+  8    4.690       0.14          3        0.348
+  9    5.700     320.00          2        0.681
+ 10    6.020     718.71          2        0.126
+ 11    6.760       0.36          3        0.323
+ 12    7.750     303.27          2        0.365
+ 13    8.060       0.16          3        0.293
+ 14    8.550     120.00          3        0.718
+ 15    8.670    1048.14          1        0.260
+Total hits: 15
+         INSTRUMENT STATISTICS
+
+Instrument 1: 1 hits
+  Duration: 1048.1 ms (avg) | 1048.1 - 1048.1 ms (range)
+  Time range: 8.670 - 8.670 sec
+  Hit times: 8.670 
+
+Instrument 2: 8 hits
+  Duration: 420.4 ms (avg) | 189.7 - 718.7 ms (range)
+  Time range: 1.640 - 7.750 sec
+  Hit times: 1.640 1.930 3.630 3.960 4.150 5.700 6.020 7.750 
+
+Instrument 3: 6 hits
+  Duration: 20.8 ms (avg) | 0.1 - 120.0 ms (range)
+  Time range: 0.590 - 8.550 sec
+  Hit times: 0.590 2.640 4.690 6.760 8.060 8.550 
